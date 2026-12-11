@@ -6,25 +6,25 @@ git_source(:github) do |repo_name|
 end
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '~> 7.2.4'
+gem 'rails', '~> 8.1.4'
 # Use sqlite3 as the database for Active Record
 gem 'sqlite3', '~> 2.10.2'
 # Use Puma as the app server
-gem 'puma', '~> 8.0'
+gem 'puma', '~> 8.1'
 # Use SCSS for stylesheets
 gem 'sassc-rails', '~> 2.1', '>= 2.1.2'
 gem 'turbo-rails', '~> 2.0'
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
 gem 'jbuilder', '~> 2.15'
 gem 'config', '~> 5.6.1'
-gem 'google-apis-analyticsdata_v1beta', '~> 0.41'
-gem 'googleauth', '~> 1.17.4'
+gem 'google-apis-analyticsdata_v1beta', '~> 0.45'
+gem 'googleauth', '~> 1.17.10'
 gem 'devise', '~> 5.0'
 gem 'httparty', '>= 0.24.0'
 gem 'jquery-rails', '~> 4.6.1'
-gem 'aws-sdk-rails', '~> 5.2.0'
+gem 'aws-sdk-rails', '~> 5.3.0'
 gem 'aws-sdk-core', '~> 3.257'
-gem 'aws-sdk-s3', '~> 1.232'
+gem 'aws-sdk-s3', '~> 1.247'
 gem 'aws-actionmailer-ses', '~> 1.2'
 gem 'render_async', '~> 2.1.11'
 gem 'coffee-rails', '~> 5.0'
@@ -42,12 +42,12 @@ gem 'webrick', '>= 1.8.2'
 gem 'net-imap', '>= 0.3.9'
 gem 'faraday', '>= 2.14.1'
 gem 'bcrypt', '~> 3.1', '>= 3.1.22'
-gem 'json', '~> 3.0'
-gem 'sentry-ruby', '~> 7.0'
+gem 'json', '~> 3.2'
+gem 'sentry-ruby', '~> 7.3'
 gem 'sentry-rails', '~> 7.0'
 
 group :production do
-  gem 'pg', '~> 1.6.3'
+  gem 'pg', '~> 1.7.1'
 end
 
 group :development, :test do
@@ -56,15 +56,15 @@ group :development, :test do
   # Adds support for Capybara system testing and selenium driver
   gem 'capybara', '~> 3.40'
   gem 'selenium-webdriver', '>= 3.142.3'
-  gem 'rspec-core', '~> 3.10'
-  gem 'rspec-rails', '~> 8.0.4'
+  gem 'rspec-core', '~> 3.13'
+  gem 'rspec-rails', '~> 8.1.0'
   gem 'awesome_print', '~> 1.9.0'
 end
 
 group :development do
   # Access an IRB console on exception pages or by using <%= console %> anywhere in the code.
-  gem 'web-console', '~> 4.2.1'
-  gem 'listen', '~> 3.10.0'
+  gem 'web-console', '~> 4.3.0'
+  gem 'listen', '~> 3.10.1'
   # Spring speeds up development by keeping your application running in the background. Read more: https://github.com/rails/spring
   gem 'spring', '~> 4.7'
 end
