@@ -3,3 +3,5 @@ en:
     mailer:
       reset_password_instructions:
         subject: 'Analytics Dashboard password reset instructions'
+      unlock_instructions:
+        subject: 'Analytics Dashboard unlock instructions'

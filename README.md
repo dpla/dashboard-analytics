@@ -249,6 +249,8 @@ User.create!(email: "admin@example.com", admin: true, hub: "All", password: Secu
 
 Subsequent users are created via the admin UI at `/admin/users`. A generated password is emailed to the new user via AWS SES.
 
+**Locked accounts:** an account locks after 10 wrong passwords in a row (Devise `:lockable`, set in `config/initializers/devise.rb`). It unlocks by itself after an hour, from the link emailed to the account's address, or when its password is reset, so an admin can also help with **Send password reset** at `/admin/users`.
+
 ---
 
 ### Date Range Handling
