@@ -1,0 +1,10 @@
+Hello <%= @resource.email %>!
+
+Your DPLA Analytics Dashboard account has been locked after too many
+unsuccessful attempts to log in. It unlocks itself in <%= @resource.class.unlock_in.inspect %>,
+or now, from the link below.
+
+<%= unlock_url(@resource, unlock_token: @token) %>
+
+---
+DPLA Analytics Dashboard — https://analytics-dashboard.dp.la
